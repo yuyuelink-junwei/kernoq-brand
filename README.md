@@ -55,10 +55,10 @@ kernoq-<类型>-<版式>-<配色>[-<尺寸>].<扩展名>
 
 ```
 logo/svg/kernoq-logo-horizontal-dark.svg
-logo/svg/kernoq-wordmark-stacked-light.svg
-logo/png/kernoq-logo-horizontal-dark-1024.png
+logo/svg/kernoq-logo-stacked-light.svg
+logo/png/kernoq-logo-horizontal-dark-2048.png
 icons/favicon-32.png
-icons/app-icon-512.png
+icons/icon-512.png
 ```
 
 ## 版本约定
